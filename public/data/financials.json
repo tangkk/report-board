@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T16:49:47.514Z",
+  "generatedAt": "2026-12-29T15:10:19.261Z",
   "source": "Finnhub reported financials / SEC filings",
   "sourceUrl": "https://finnhub.io/docs/api/financials-reported",
   "marketSource": "Finnhub EOD",
   "assumptions": {
-    "riskFreeRate": 5.02,
-    "riskFreeDate": "2026-12-22",
+    "riskFreeRate": 5.04,
+    "riskFreeDate": "2026-12-24",
     "equityRiskPremium": 5,
     "source": "FRED DGS10"
   },
@@ -245,8 +245,8 @@
         }
       ],
       "market": {
-        "price": 140.66,
-        "date": "2026-12-28",
+        "price": 141.33,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -486,8 +486,8 @@
         }
       ],
       "market": {
-        "price": 397.55,
-        "date": "2026-12-28",
+        "price": 403.9,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -727,8 +727,8 @@
         }
       ],
       "market": {
-        "price": 471.07,
-        "date": "2026-12-28",
+        "price": 479.7,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -941,8 +941,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 183.43,
-        "date": "2026-12-28",
+        "price": 184.46,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -1182,8 +1182,8 @@
         }
       ],
       "market": {
-        "price": 353.15,
-        "date": "2026-12-28",
+        "price": 360.5,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -1423,8 +1423,8 @@
         }
       ],
       "market": {
-        "price": 26.75,
-        "date": "2026-12-28",
+        "price": 26.78,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -1442,7 +1442,7 @@
       "dataBasis": "basic-metrics",
       "reportCurrency": "EUR",
       "metrics": {
-        "beta": 2.013878,
+        "beta": 1.952102,
         "epsTTM": 26.964399999999998,
         "peTTM": 46.6339,
         "psTTM": 13.7516,
@@ -1637,8 +1637,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 1384.12,
-        "date": "2026-12-28",
+        "price": 1383.47,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -1878,8 +1878,8 @@
         }
       ],
       "market": {
-        "price": 299.79,
-        "date": "2026-12-28",
+        "price": 300.66,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -2119,8 +2119,8 @@
         }
       ],
       "market": {
-        "price": 182.17,
-        "date": "2026-12-28",
+        "price": 182.88,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -2360,8 +2360,8 @@
         }
       ],
       "market": {
-        "price": 138.83,
-        "date": "2026-12-28",
+        "price": 139.73,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -2601,8 +2601,8 @@
         }
       ],
       "market": {
-        "price": 222.83,
-        "date": "2026-12-28",
+        "price": 220.97,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -2842,8 +2842,8 @@
         }
       ],
       "market": {
-        "price": 171.8,
-        "date": "2026-12-28",
+        "price": 172.22,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -2861,7 +2861,7 @@
       "dataBasis": "basic-metrics",
       "reportCurrency": "TWD",
       "metrics": {
-        "beta": 0.9245761,
+        "beta": 0.9238439,
         "epsTTM": 98.25160000000001,
         "peTTM": 21.5777,
         "psTTM": 11.118,
@@ -3056,8 +3056,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 343.64,
-        "date": "2026-12-28",
+        "price": 345.96,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -3297,8 +3297,8 @@
         }
       ],
       "market": {
-        "price": 56.96,
-        "date": "2026-12-28",
+        "price": 57.95,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -3511,8 +3511,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 38.05,
-        "date": "2026-12-28",
+        "price": 38.61,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -3530,7 +3530,7 @@
       "dataBasis": "basic-metrics",
       "reportCurrency": "TWD",
       "metrics": {
-        "beta": 1.2648541,
+        "beta": 1.2696228,
         "epsTTM": 6.7513,
         "peTTM": 12.1783,
         "psTTM": 3.8906,
@@ -3725,8 +3725,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 12.47,
-        "date": "2026-12-28",
+        "price": 12.65,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -3745,11 +3745,11 @@
       "reportCurrency": "USD",
       "metrics": {
         "beta": 2.4722764,
-        "epsTTM": 74.2111,
-        "peTTM": 10.1156,
-        "psTTM": 6.4534,
-        "evEbitdaTTM": 7.5919,
-        "evRevenueTTM": 6.2042,
+        "epsTTM": 110.80279999999999,
+        "peTTM": 6.771,
+        "psTTM": 4.6927,
+        "evEbitdaTTM": 5.1444,
+        "evRevenueTTM": 4.3774,
         "revenueGrowth3Y": 104.65,
         "revenueGrowth5Y": 36.89,
         "epsGrowth3Y": null,
@@ -3757,9 +3757,9 @@
         "ebitdaCagr5Y": 54.17,
         "freeCashFlowPerShareTTM": null,
         "fcfMarginTTM": null,
-        "grossMarginTTM": 80.72,
-        "operatingMarginTTM": 74.59,
-        "netProfitMarginTTM": 63.8
+        "grossMarginTTM": 84.64,
+        "operatingMarginTTM": 79.69,
+        "netProfitMarginTTM": 69.31
       },
       "periods": [
         {
@@ -3966,8 +3966,8 @@
         }
       ],
       "market": {
-        "price": 738.06,
-        "date": "2026-12-28",
+        "price": 730.9,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -3985,7 +3985,7 @@
       "dataBasis": "reported-financials",
       "reportCurrency": "USD",
       "metrics": {
-        "beta": 3.390338,
+        "beta": 3.3045049,
         "epsTTM": 15.5583,
         "peTTM": 5.126,
         "psTTM": 3.4364,
@@ -4159,8 +4159,8 @@
         }
       ],
       "market": {
-        "price": 86.37,
-        "date": "2026-12-28",
+        "price": 86.35,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -4400,8 +4400,8 @@
         }
       ],
       "market": {
-        "price": 354.28,
-        "date": "2026-12-28",
+        "price": 357.57,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -4641,8 +4641,8 @@
         }
       ],
       "market": {
-        "price": 597.5,
-        "date": "2026-12-28",
+        "price": 607.51,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -4882,8 +4882,8 @@
         }
       ],
       "market": {
-        "price": 465.36,
-        "date": "2026-12-28",
+        "price": 461.47,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -5123,8 +5123,8 @@
         }
       ],
       "market": {
-        "price": 273.29,
-        "date": "2026-12-28",
+        "price": 273.76,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -5144,10 +5144,10 @@
       "metrics": {
         "beta": 1.211869,
         "epsTTM": 19.185399999999998,
-        "peTTM": 15.2784,
-        "psTTM": 7.6439,
-        "evEbitdaTTM": 22.0327,
-        "evRevenueTTM": 7.7899,
+        "peTTM": 15.1047,
+        "psTTM": 7.557,
+        "evEbitdaTTM": 21.7869,
+        "evRevenueTTM": 7.703,
         "revenueGrowth3Y": 12.51,
         "revenueGrowth5Y": 17.15,
         "epsGrowth3Y": 33.35,
@@ -5364,8 +5364,8 @@
         }
       ],
       "market": {
-        "price": 288.75,
-        "date": "2026-12-28",
+        "price": 288.32,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -5384,11 +5384,11 @@
       "reportCurrency": "U_USD",
       "metrics": {
         "beta": 1.8639811,
-        "epsTTM": 5.9188,
-        "peTTM": 21.3373,
+        "epsTTM": 5.945,
+        "peTTM": 21.2399,
         "psTTM": 4.8435,
-        "evEbitdaTTM": 15.2407,
-        "evRevenueTTM": 6.1411,
+        "evEbitdaTTM": 18.0994,
+        "evRevenueTTM": 6.2762,
         "revenueGrowth3Y": 10.48,
         "revenueGrowth5Y": 10.72,
         "epsGrowth3Y": 24.02,
@@ -5398,7 +5398,7 @@
         "fcfMarginTTM": null,
         "grossMarginTTM": 61.94,
         "operatingMarginTTM": 33.1,
-        "netProfitMarginTTM": 22.7
+        "netProfitMarginTTM": 22.8
       },
       "periods": [
         {
@@ -5605,8 +5605,8 @@
         }
       ],
       "market": {
-        "price": 116.62,
-        "date": "2026-12-28",
+        "price": 116.84,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -5846,8 +5846,8 @@
         }
       ],
       "market": {
-        "price": 281.93,
-        "date": "2026-12-28",
+        "price": 284.01,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -6087,8 +6087,8 @@
         }
       ],
       "market": {
-        "price": 205.87,
-        "date": "2026-12-28",
+        "price": 208.14,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -6328,8 +6328,8 @@
         }
       ],
       "market": {
-        "price": 298.62,
-        "date": "2026-12-28",
+        "price": 303.64,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -6569,8 +6569,8 @@
         }
       ],
       "market": {
-        "price": 193.49,
-        "date": "2026-12-28",
+        "price": 195.22,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -6810,8 +6810,8 @@
         }
       ],
       "market": {
-        "price": 79.74,
-        "date": "2026-12-28",
+        "price": 79.91,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -7051,8 +7051,8 @@
         }
       ],
       "market": {
-        "price": 497.99,
-        "date": "2026-12-28",
+        "price": 495.26,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -7196,8 +7196,8 @@
         }
       ],
       "market": {
-        "price": 64.58,
-        "date": "2026-12-28",
+        "price": 65.69,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -7437,8 +7437,8 @@
         }
       ],
       "market": {
-        "price": 155.59,
-        "date": "2026-12-28",
+        "price": 155.78,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -7678,8 +7678,8 @@
         }
       ],
       "market": {
-        "price": 207.86,
-        "date": "2026-12-28",
+        "price": 204.45,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -7919,8 +7919,8 @@
         }
       ],
       "market": {
-        "price": 281.15,
-        "date": "2026-12-28",
+        "price": 277.29,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -8160,8 +8160,8 @@
         }
       ],
       "market": {
-        "price": 256.54,
-        "date": "2026-12-28",
+        "price": 262.59,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -8401,8 +8401,8 @@
         }
       ],
       "market": {
-        "price": 497.45,
-        "date": "2026-12-28",
+        "price": 504.22,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -8642,8 +8642,8 @@
         }
       ],
       "market": {
-        "price": 726.71,
-        "date": "2026-12-28",
+        "price": 727.43,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -8883,8 +8883,8 @@
         }
       ],
       "market": {
-        "price": 64.64,
-        "date": "2026-12-28",
+        "price": 64.41,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -9124,8 +9124,8 @@
         }
       ],
       "market": {
-        "price": 60.61,
-        "date": "2026-12-28",
+        "price": 60.39,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -9145,10 +9145,10 @@
       "metrics": {
         "beta": 2.6777306,
         "epsTTM": 1.6397,
-        "peTTM": 108.7429,
-        "psTTM": 16.3187,
-        "evEbitdaTTM": 110.7288,
-        "evRevenueTTM": 16.1869,
+        "peTTM": 108.6648,
+        "psTTM": 16.307,
+        "evEbitdaTTM": 110.6487,
+        "evRevenueTTM": 16.1752,
         "revenueGrowth3Y": 27.31,
         "revenueGrowth5Y": 31.58,
         "epsGrowth3Y": null,
@@ -9269,8 +9269,8 @@
         }
       ],
       "market": {
-        "price": 174.61,
-        "date": "2026-12-28",
+        "price": 177.25,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -9486,8 +9486,8 @@
         }
       ],
       "market": {
-        "price": 181.79,
-        "date": "2026-12-28",
+        "price": 181.81,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -9727,8 +9727,8 @@
         }
       ],
       "market": {
-        "price": 174.62,
-        "date": "2026-12-28",
+        "price": 174.88,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -9968,8 +9968,8 @@
         }
       ],
       "market": {
-        "price": 233.81,
-        "date": "2026-12-28",
+        "price": 235.94,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -10209,8 +10209,8 @@
         }
       ],
       "market": {
-        "price": 158.34,
-        "date": "2026-12-28",
+        "price": 160.41,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -10450,8 +10450,8 @@
         }
       ],
       "market": {
-        "price": 250.82,
-        "date": "2026-12-28",
+        "price": 253.14,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -10691,8 +10691,8 @@
         }
       ],
       "market": {
-        "price": 622.62,
-        "date": "2026-12-28",
+        "price": 628.83,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -10932,8 +10932,8 @@
         }
       ],
       "market": {
-        "price": 132.05,
-        "date": "2026-12-28",
+        "price": 134.09,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -11173,8 +11173,8 @@
         }
       ],
       "market": {
-        "price": 263.18,
-        "date": "2026-12-28",
+        "price": 263.12,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -11194,10 +11194,10 @@
       "metrics": {
         "beta": 2.1762347,
         "epsTTM": 5.3464,
-        "peTTM": 31.8731,
-        "psTTM": 5.0981,
-        "evEbitdaTTM": 22.9187,
-        "evRevenueTTM": 5.0535,
+        "peTTM": 31.6996,
+        "psTTM": 5.0704,
+        "evEbitdaTTM": 22.7928,
+        "evRevenueTTM": 5.0258,
         "revenueGrowth3Y": 21.59,
         "revenueGrowth5Y": 18.54,
         "epsGrowth3Y": 156.36,
@@ -11414,8 +11414,8 @@
         }
       ],
       "market": {
-        "price": 185.37,
-        "date": "2026-12-28",
+        "price": 185.58,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -11655,8 +11655,8 @@
         }
       ],
       "market": {
-        "price": 335.68,
-        "date": "2026-12-28",
+        "price": 335.29,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -11896,8 +11896,8 @@
         }
       ],
       "market": {
-        "price": 667.73,
-        "date": "2026-12-28",
+        "price": 669.86,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -12137,8 +12137,8 @@
         }
       ],
       "market": {
-        "price": 253.5,
-        "date": "2026-12-28",
+        "price": 253.82,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -12378,8 +12378,8 @@
         }
       ],
       "market": {
-        "price": 274.46,
-        "date": "2026-12-28",
+        "price": 279.22,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -12399,10 +12399,10 @@
       "metrics": {
         "beta": 1.3941085,
         "epsTTM": 7.9612,
-        "peTTM": 17.5053,
-        "psTTM": 2.346,
-        "evEbitdaTTM": 10.3044,
-        "evRevenueTTM": 3.2879,
+        "peTTM": 17.2347,
+        "psTTM": 2.3097,
+        "evEbitdaTTM": 10.1907,
+        "evRevenueTTM": 3.2516,
         "revenueGrowth3Y": 4.01,
         "revenueGrowth5Y": 10.14,
         "epsGrowth3Y": null,
@@ -12619,8 +12619,8 @@
         }
       ],
       "market": {
-        "price": 146.81,
-        "date": "2026-12-28",
+        "price": 148.45,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -12764,8 +12764,8 @@
         }
       ],
       "market": {
-        "price": 808.14,
-        "date": "2026-12-28",
+        "price": 813.45,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -13005,8 +13005,8 @@
         }
       ],
       "market": {
-        "price": 107.51,
-        "date": "2026-12-28",
+        "price": 108.36,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -13246,8 +13246,8 @@
         }
       ],
       "market": {
-        "price": 84.24,
-        "date": "2026-12-28",
+        "price": 84.08,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -13391,8 +13391,8 @@
         }
       ],
       "market": {
-        "price": 19.66,
-        "date": "2026-12-28",
+        "price": 21.55,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -13412,10 +13412,10 @@
       "metrics": {
         "beta": 0.68707967,
         "epsTTM": 2.9038000000000004,
-        "peTTM": 17.496,
-        "psTTM": 1.1046,
-        "evEbitdaTTM": 25.7466,
-        "evRevenueTTM": 1.6886,
+        "peTTM": 17.5037,
+        "psTTM": 1.1051,
+        "evEbitdaTTM": 25.754,
+        "evRevenueTTM": 1.6891,
         "revenueGrowth3Y": 1.44,
         "revenueGrowth5Y": 3.81,
         "epsGrowth3Y": -11.85,
@@ -13605,8 +13605,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 61.08,
-        "date": "2026-12-28",
+        "price": 60.55,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -13626,10 +13626,10 @@
       "metrics": {
         "beta": 0.5004477,
         "epsTTM": 5.9724,
-        "peTTM": 12.161,
-        "psTTM": 1.3299,
-        "evEbitdaTTM": 25.4299,
-        "evRevenueTTM": 1.4001,
+        "peTTM": 12.1663,
+        "psTTM": 1.3305,
+        "evEbitdaTTM": 25.4405,
+        "evRevenueTTM": 1.4007,
         "revenueGrowth3Y": 5.62,
         "revenueGrowth5Y": 7.37,
         "epsGrowth3Y": 17.04,
@@ -13677,8 +13677,8 @@
         }
       ],
       "market": {
-        "price": 83.26,
-        "date": "2026-12-28",
+        "price": 82.4,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -13699,9 +13699,9 @@
         "beta": 1.986204,
         "epsTTM": -0.155,
         "peTTM": null,
-        "psTTM": 1.1813,
-        "evEbitdaTTM": 43.2549,
-        "evRevenueTTM": 1.8472,
+        "psTTM": 1.1819,
+        "evEbitdaTTM": 43.267,
+        "evRevenueTTM": 1.8477,
         "revenueGrowth3Y": 5.33,
         "revenueGrowth5Y": 7.76,
         "epsGrowth3Y": null,
@@ -13891,8 +13891,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 6.41,
-        "date": "2026-12-28",
+        "price": 6.47,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -14105,8 +14105,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 2.98,
-        "date": "2026-12-28",
+        "price": 3.12,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -14124,7 +14124,7 @@
       "dataBasis": "basic-metrics",
       "reportCurrency": "USD",
       "metrics": {
-        "beta": 2.0982442,
+        "beta": 2.1308208,
         "epsTTM": -0.4409,
         "peTTM": null,
         "psTTM": 9.0861,
@@ -14290,8 +14290,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 2.86,
-        "date": "2026-12-28",
+        "price": 2.91,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -14504,8 +14504,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 17,
-        "date": "2026-12-28",
+        "price": 16.9,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -14781,8 +14781,8 @@
         }
       ],
       "market": {
-        "price": 36.4,
-        "date": "2026-12-28",
+        "price": 36.6,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -14802,10 +14802,10 @@
       "metrics": {
         "beta": -0.04965506,
         "epsTTM": 15.640600000000001,
-        "peTTM": 9.2871,
-        "psTTM": 1.9011,
-        "evEbitdaTTM": 6.9879,
-        "evRevenueTTM": 1.6227,
+        "peTTM": 9.2904,
+        "psTTM": 1.9018,
+        "evEbitdaTTM": 6.9909,
+        "evRevenueTTM": 1.6234,
         "revenueGrowth3Y": 49,
         "revenueGrowth5Y": 48.65,
         "epsGrowth3Y": 44.45,
@@ -14995,8 +14995,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 89.53,
-        "date": "2026-12-28",
+        "price": 88.8,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -15014,12 +15014,12 @@
       "dataBasis": "basic-metrics",
       "reportCurrency": "CNY",
       "metrics": {
-        "beta": 1.5749644,
+        "beta": 1.5525705,
         "epsTTM": 5.6568,
-        "peTTM": 13.744,
-        "psTTM": 0.1663,
-        "evEbitdaTTM": 28.0099,
-        "evRevenueTTM": 0.1595,
+        "peTTM": 13.7473,
+        "psTTM": 0.1664,
+        "evEbitdaTTM": 28.017,
+        "evRevenueTTM": 0.1596,
         "revenueGrowth3Y": 7.76,
         "revenueGrowth5Y": 11.91,
         "epsGrowth3Y": 26.41,
@@ -15209,8 +15209,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 27.54,
-        "date": "2026-12-28",
+        "price": 26.87,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -15230,10 +15230,10 @@
       "metrics": {
         "beta": 0.73183465,
         "epsTTM": 10.0139,
-        "peTTM": 14.7948,
-        "psTTM": 4.116,
-        "evEbitdaTTM": 10.6883,
-        "evRevenueTTM": 4.0948,
+        "peTTM": 14.8012,
+        "psTTM": 4.1178,
+        "evEbitdaTTM": 10.693,
+        "evRevenueTTM": 4.0966,
         "revenueGrowth3Y": 5.29,
         "revenueGrowth5Y": 8.86,
         "epsGrowth3Y": 19.35,
@@ -15423,8 +15423,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 111.2,
-        "date": "2026-12-28",
+        "price": 110.24,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -15444,10 +15444,10 @@
       "metrics": {
         "beta": 0.63678193,
         "epsTTM": 2.8425000000000002,
-        "peTTM": 11.7141,
-        "psTTM": 3.0363,
-        "evEbitdaTTM": 10.3142,
-        "evRevenueTTM": 3.0339,
+        "peTTM": 11.7192,
+        "psTTM": 3.0376,
+        "evEbitdaTTM": 10.3189,
+        "evRevenueTTM": 3.0353,
         "revenueGrowth3Y": 5.1,
         "revenueGrowth5Y": 2.45,
         "epsGrowth3Y": 46.26,
@@ -15637,8 +15637,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 10.38,
-        "date": "2026-12-28",
+        "price": 10.25,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -15658,10 +15658,10 @@
       "metrics": {
         "beta": 0.6100903,
         "epsTTM": 3.4524,
-        "peTTM": 22.184,
-        "psTTM": 1.0904,
-        "evEbitdaTTM": 167.6173,
-        "evRevenueTTM": 1.3201,
+        "peTTM": 22.1937,
+        "psTTM": 1.0909,
+        "evEbitdaTTM": 167.6778,
+        "evRevenueTTM": 1.3206,
         "revenueGrowth3Y": 11.49,
         "revenueGrowth5Y": 20.39,
         "epsGrowth3Y": null,
@@ -15851,8 +15851,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 12.54,
-        "date": "2026-12-28",
+        "price": 11.9,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -15873,9 +15873,9 @@
         "beta": 0.87669855,
         "epsTTM": -1.9408,
         "peTTM": null,
-        "psTTM": 0.3666,
-        "evEbitdaTTM": 451.9037,
-        "evRevenueTTM": 0.368,
+        "psTTM": 0.3668,
+        "evEbitdaTTM": 452.1007,
+        "evRevenueTTM": 0.3682,
         "revenueGrowth3Y": 21.09,
         "revenueGrowth5Y": 40.02,
         "epsGrowth3Y": null,
@@ -16065,8 +16065,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 2.55,
-        "date": "2026-12-28",
+        "price": 2.6,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -16087,9 +16087,9 @@
         "beta": 0.8635692,
         "epsTTM": -1.8851999999999998,
         "peTTM": null,
-        "psTTM": 0.8813,
-        "evEbitdaTTM": 110.7972,
-        "evRevenueTTM": 1.1536,
+        "psTTM": 0.8816,
+        "evEbitdaTTM": 110.8276,
+        "evRevenueTTM": 1.1539,
         "revenueGrowth3Y": 41.89,
         "revenueGrowth5Y": 67.35,
         "epsGrowth3Y": null,
@@ -16279,8 +16279,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 9.11,
-        "date": "2026-12-28",
+        "price": 9.52,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -16298,12 +16298,12 @@
       "dataBasis": "basic-metrics",
       "reportCurrency": "CNY",
       "metrics": {
-        "beta": 1.2552165,
+        "beta": 1.3273745,
         "epsTTM": -2.1359,
         "peTTM": null,
-        "psTTM": 0.806,
-        "evEbitdaTTM": 123.404,
-        "evRevenueTTM": 0.5036,
+        "psTTM": 0.8061,
+        "evEbitdaTTM": 123.4522,
+        "evRevenueTTM": 0.5038,
         "revenueGrowth3Y": 35.36,
         "revenueGrowth5Y": 64.04,
         "epsGrowth3Y": null,
@@ -16493,8 +16493,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 12.05,
-        "date": "2026-12-28",
+        "price": 12.24,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -16758,8 +16758,8 @@
         }
       ],
       "market": {
-        "price": 344.17,
-        "date": "2026-12-28",
+        "price": 343.93,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -16999,8 +16999,8 @@
         }
       ],
       "market": {
-        "price": 162.11,
-        "date": "2026-12-28",
+        "price": 163.74,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -17240,8 +17240,8 @@
         }
       ],
       "market": {
-        "price": 292.52,
-        "date": "2026-12-28",
+        "price": 294.3,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -17481,8 +17481,8 @@
         }
       ],
       "market": {
-        "price": 359.08,
-        "date": "2026-12-28",
+        "price": 359.41,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -17722,8 +17722,8 @@
         }
       ],
       "market": {
-        "price": 268.25,
-        "date": "2026-12-28",
+        "price": 270.6,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -17963,8 +17963,8 @@
         }
       ],
       "market": {
-        "price": 67.05,
-        "date": "2026-12-28",
+        "price": 67.72,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -18204,8 +18204,8 @@
         }
       ],
       "market": {
-        "price": 1422.46,
-        "date": "2026-12-28",
+        "price": 1427.57,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -18445,8 +18445,8 @@
         }
       ],
       "market": {
-        "price": 68.11,
-        "date": "2026-12-28",
+        "price": 68.38,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -18686,8 +18686,8 @@
         }
       ],
       "market": {
-        "price": 279.14,
-        "date": "2026-12-28",
+        "price": 278.05,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -18706,16 +18706,16 @@
       "reportCurrency": "USD",
       "metrics": {
         "beta": 1.162956,
-        "epsTTM": 4.1108,
+        "epsTTM": 4.1088000000000005,
         "peTTM": 102.56,
         "psTTM": 8.2885,
-        "evEbitdaTTM": 36.7519,
+        "evEbitdaTTM": 42.1562,
         "evRevenueTTM": 8.9465,
         "revenueGrowth3Y": 22.49,
         "revenueGrowth5Y": 18.38,
         "epsGrowth3Y": -19.65,
         "epsGrowth5Y": -3.11,
-        "ebitdaCagr5Y": 29.96,
+        "ebitdaCagr5Y": 21.96,
         "freeCashFlowPerShareTTM": null,
         "fcfMarginTTM": null,
         "grossMarginTTM": 73.24,
@@ -18927,8 +18927,8 @@
         }
       ],
       "market": {
-        "price": 420.46,
-        "date": "2026-12-28",
+        "price": 420.01,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -19168,8 +19168,8 @@
         }
       ],
       "market": {
-        "price": 389.81,
-        "date": "2026-12-28",
+        "price": 397.4,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -19190,9 +19190,9 @@
         "beta": 0.7529423,
         "epsTTM": -0.49029999999999996,
         "peTTM": null,
-        "psTTM": 13.6028,
+        "psTTM": 13.4515,
         "evEbitdaTTM": null,
-        "evRevenueTTM": 13.7455,
+        "evRevenueTTM": 13.5941,
         "revenueGrowth3Y": 27.51,
         "revenueGrowth5Y": 37.87,
         "epsGrowth3Y": null,
@@ -19409,8 +19409,8 @@
         }
       ],
       "market": {
-        "price": 287.16,
-        "date": "2026-12-28",
+        "price": 293.45,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -19650,8 +19650,8 @@
         }
       ],
       "market": {
-        "price": 201.71,
-        "date": "2026-12-28",
+        "price": 206.19,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -19669,7 +19669,7 @@
       "dataBasis": "basic-metrics",
       "reportCurrency": "EUR",
       "metrics": {
-        "beta": 1.1926724,
+        "beta": 1.1685593,
         "epsTTM": 6.9259,
         "peTTM": 27.5509,
         "psTTM": 5.6241,
@@ -19864,8 +19864,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 204.8,
-        "date": "2026-12-28",
+        "price": 205.6,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -20105,8 +20105,8 @@
         }
       ],
       "market": {
-        "price": 230.35,
-        "date": "2026-12-28",
+        "price": 242.2,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -20346,8 +20346,8 @@
         }
       ],
       "market": {
-        "price": 1349.82,
-        "date": "2026-12-28",
+        "price": 1344.9,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -20365,7 +20365,7 @@
       "dataBasis": "basic-metrics",
       "reportCurrency": "DKK",
       "metrics": {
-        "beta": 1.7830232,
+        "beta": 1.7771286,
         "epsTTM": 25.466900000000003,
         "peTTM": 10.7299,
         "psTTM": 3.6397,
@@ -20560,8 +20560,8 @@
       ],
       "filings": [],
       "market": {
-        "price": 40.44,
-        "date": "2026-12-28",
+        "price": 40.13,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -20801,8 +20801,8 @@
         }
       ],
       "market": {
-        "price": 259.59,
-        "date": "2026-12-28",
+        "price": 258.8,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -21042,8 +21042,8 @@
         }
       ],
       "market": {
-        "price": 138.2,
-        "date": "2026-12-28",
+        "price": 137.9,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -21283,8 +21283,8 @@
         }
       ],
       "market": {
-        "price": 26.75,
-        "date": "2026-12-28",
+        "price": 26.7,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -21525,7 +21525,7 @@
       ],
       "market": {
         "price": 293.94,
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
@@ -21765,8 +21765,8 @@
         }
       ],
       "market": {
-        "price": 476.73,
-        "date": "2026-12-28",
+        "price": 476.32,
+        "date": "2026-12-29",
         "currency": "USD",
         "source": "Finnhub EOD"
       }
